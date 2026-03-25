@@ -59,14 +59,3 @@ I’ve been designing interfaces for **e‑commerce, small businesses (UMKM), an
 - ☕ Best ideas come after tea + accoustis beats.
 
 ---
-
-## 💬 Favorite Quote
-
-> "Design is not just what it looks like and feels like. Design is how it works." – Steve Jobs
-
----
-
-## 🎥 How the Animations Work
-
-- Typing animation menggunakan **Readme Typing SVG** (SVG dinamis lewat URL, tanpa JS, aman untuk README).  
-- Banner animasi dibuat dengan **SVG + CSS animation** di dalam file `.svg`. [web:1][web:16][web:27]
