@@ -41,7 +41,6 @@ I’ve been designing interfaces for **e‑commerce, small businesses (UMKM), an
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=yourusername&theme=tokyonight" alt="GitHub Streak" />
-</p> [web:1][web:17]
 
 ---
 
