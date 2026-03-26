@@ -1,6 +1,6 @@
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?size=26&duration=2600&pause=1100&color=00C4FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Shelina;UI%2FUX+Designer;Web+%26+Mobile+Product+Design;Like+E-commerce+etc;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?size=26&duration=2600&pause=1100&color=ffd1dc&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Shelina;UI%2FUX+Designer;Web+%26+Mobile+Product+Design;Such+as+E-commerce,+etc.;" alt="Typing SVG" />
 </p>
 
 ---
@@ -16,7 +16,6 @@ I’ve been designing interfaces for **e‑commerce, small businesses (UMKM), an
 - Figma: wireframing, prototyping, design systems, components.
 - UX: user flow, information architecture, basic user research.
 - UI: layout, typography, color, responsive design.
-- Handoff: design specs for developers, basic HTML & CSS understanding.
   
 ### 🎨 Design
 - Figma (Wireframing, Prototyping, Design Systems)
@@ -26,10 +25,9 @@ I’ve been designing interfaces for **e‑commerce, small businesses (UMKM), an
 
 ### 💻 Development & Tools
 - HTML, CSS, JavaScript
-- Basic React
 - Git & GitHub
 - BPMN Modeling Tools
-- Notion, Miro, FigJam
+- Notion, FigJam, Vscode, Canva
 
 ---
 
@@ -54,7 +52,7 @@ I’ve been designing interfaces for **e‑commerce, small businesses (UMKM), an
 ## ✨ Fun Facts
 
 - 🎧 I love listening music while doing everything.
-- 🎯 Currently working on a **Generative AI Music App** for meditation and agent ai.
+- 🎯 Currently working on building a agent ai and mobile apps for responsible consumption and production.
 - ☕ Best ideas come after tea + accoustis beats.
 
 ---
