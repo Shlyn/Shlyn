@@ -47,8 +47,8 @@ I’ve been designing interfaces for **e‑commerce, small businesses (UMKM), an
 
 ## 🌐 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/yourprofile  
-- Instagram: https://instagram.com/yourhandle  
+- LinkedIn: http://id.linkedin.com/in/shelina-c-a81a78383  
+- Instagram: https://instagram.com/shelinn.y  
 
 ---
 
